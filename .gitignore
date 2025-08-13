@@ -1,0 +1,4 @@
+# 설정파일 제외
+config.py
+
+__pycache__
